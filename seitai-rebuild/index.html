@@ -1,0 +1,781 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="robots" content="noindex, nofollow">
+<title>静庵整体院｜札幌・大通｜繰り返す肩こり・腰痛に、原因から向き合う整体</title>
+<meta name="description" content="札幌市中央区・大通駅徒歩4分の整体院。痛む場所だけをほぐすのではなく、姿勢と体の使い方から原因を探す施術。完全予約制、初回は検査と説明を丁寧に。">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Shippori+Mincho+B1:wght@500;600;700&family=Zen+Kaku+Gothic+New:wght@400;500;700&display=swap" rel="stylesheet">
+<style>
+:root{
+  --paper:#F7F3EC;
+  --paper-2:#EFE8DB;
+  --card:#FFFDF8;
+  --ink:#2E2A25;
+  --ink-soft:#5D574D;
+  --moss:#3E5648;
+  --moss-deep:#2B4034;
+  --accent:#B26A41;
+  --line:#DCD2BF;
+  --shadow:0 16px 40px rgba(46,42,37,.10);
+  --r:14px;
+  --head-h:64px;
+}
+*{margin:0;padding:0;box-sizing:border-box}
+html{scroll-behavior:smooth;scroll-padding-top:calc(var(--head-h) + 16px)}
+body{
+  font-family:"Zen Kaku Gothic New",sans-serif;
+  font-size:16px;line-height:1.8;letter-spacing:.02em;
+  color:var(--ink);background:var(--paper);
+  -webkit-font-smoothing:antialiased;
+  overflow-x:hidden;
+}
+img{display:block;max-width:100%}
+a{color:inherit;text-decoration:none}
+.mincho{font-family:"Shippori Mincho B1",serif}
+.ph{white-space:nowrap}
+.wrap{width:min(1120px,100% - 48px);margin-inline:auto}
+section{padding:96px 0}
+.sec-head{margin-bottom:48px}
+.sec-label{
+  display:flex;align-items:center;gap:12px;
+  font-size:12px;font-weight:700;letter-spacing:.28em;color:var(--accent);
+  margin-bottom:16px;
+}
+.sec-label::before{content:"";width:32px;height:1px;background:var(--accent)}
+.sec-head h2{
+  font-family:"Shippori Mincho B1",serif;font-weight:600;
+  font-size:clamp(26px,4.6vw,39px);line-height:1.5;letter-spacing:.06em;
+}
+.sec-head p{margin-top:16px;color:var(--ink-soft);max-width:640px}
+
+/* ---------- reveal animation ---------- */
+.io{opacity:0;transform:translateY(22px);transition:opacity .7s ease,transform .7s cubic-bezier(.22,.8,.32,1);transition-delay:var(--d,0s)}
+.io.on{opacity:1;transform:none}
+
+/* ---------- header ---------- */
+header{
+  position:fixed;inset:0 0 auto 0;z-index:60;height:var(--head-h);
+  display:flex;align-items:center;
+  transition:background .35s ease,box-shadow .35s ease;
+}
+header.scrolled{background:rgba(247,243,236,.92);backdrop-filter:blur(10px);box-shadow:0 1px 0 var(--line)}
+.header-in{width:min(1200px,100% - 40px);margin-inline:auto;display:flex;align-items:center;justify-content:space-between;gap:16px}
+.logo{display:flex;align-items:baseline;gap:10px;line-height:1}
+.logo .logo-main{font-family:"Shippori Mincho B1",serif;font-size:22px;font-weight:700;letter-spacing:.14em}
+.logo .logo-sub{font-size:10px;letter-spacing:.3em;color:var(--ink-soft)}
+nav.main-nav{display:flex;gap:28px;font-size:14px;font-weight:500}
+nav.main-nav a{position:relative;padding:4px 0}
+nav.main-nav a::after{content:"";position:absolute;left:0;bottom:0;width:100%;height:1px;background:var(--moss);transform:scaleX(0);transform-origin:right;transition:transform .3s ease}
+nav.main-nav a:hover::after{transform:scaleX(1);transform-origin:left}
+.btn{
+  display:inline-flex;align-items:center;justify-content:center;gap:8px;
+  font-weight:700;white-space:nowrap;cursor:pointer;border:1px solid transparent;
+  transition:transform .25s ease,box-shadow .25s ease,background .25s ease,color .25s ease;
+}
+.btn-primary{background:var(--moss-deep);color:var(--paper);border-radius:999px}
+.btn-primary:hover{background:var(--moss);transform:translateY(-2px);box-shadow:0 10px 24px rgba(43,64,52,.28)}
+.btn-ghost{background:transparent;color:var(--ink);border-color:var(--ink);border-radius:999px}
+.btn-ghost:hover{background:var(--ink);color:var(--paper);transform:translateY(-2px)}
+.btn-head{padding:9px 22px;font-size:14px}
+@media(max-width:900px){nav.main-nav{display:none}}
+@media(max-width:480px){.logo .logo-sub{display:none}.btn-head{padding:8px 16px;font-size:13px}}
+
+/* ---------- hero ---------- */
+.hero{position:relative;min-height:100svh;display:flex;align-items:flex-end;padding:calc(var(--head-h) + 40px) 0 0;overflow:hidden}
+.hero-media{position:absolute;inset:0;z-index:0}
+.hero-media img{width:100%;height:112%;object-fit:cover;object-position:center 30%;will-change:transform}
+.hero-media::after{
+  content:"";position:absolute;inset:0;
+  background:linear-gradient(90deg,rgba(247,243,236,.94) 0%,rgba(247,243,236,.78) 42%,rgba(247,243,236,.12) 72%,rgba(247,243,236,0) 100%);
+}
+.hero-in{position:relative;z-index:2;width:min(1120px,100% - 48px);margin-inline:auto;padding-bottom:56px}
+.hero-label{
+  display:inline-flex;align-items:center;gap:10px;
+  font-size:13px;font-weight:700;letter-spacing:.18em;color:var(--moss-deep);
+  border:1px solid var(--moss);border-radius:999px;padding:6px 16px;background:rgba(247,243,236,.7);
+  margin-bottom:24px;
+}
+.hero h1{
+  font-family:"Shippori Mincho B1",serif;font-weight:600;
+  font-size:clamp(33px,7.4vw,56px);line-height:1.45;letter-spacing:.05em;color:var(--ink);
+  text-shadow:0 1px 0 rgba(247,243,236,.6);
+}
+.hero h1 .accent{color:var(--accent)}
+.hero-sub{margin-top:24px;max-width:520px;color:#453F36;font-size:16px}
+.hero-cta{display:flex;flex-wrap:wrap;gap:14px;margin-top:32px}
+.btn-hero{padding:15px 34px;font-size:16px}
+.hero-chips{display:flex;flex-wrap:wrap;gap:10px 22px;margin-top:36px;font-size:13px;font-weight:500;color:var(--ink-soft)}
+.hero-chips span{display:inline-flex;align-items:center;gap:8px}
+.hero-chips svg{width:15px;height:15px;stroke:var(--moss);fill:none;stroke-width:2;flex:none}
+.scroll-cue{
+  position:absolute;right:28px;bottom:0;z-index:2;
+  display:flex;flex-direction:column;align-items:center;gap:10px;
+  font-size:10px;letter-spacing:.34em;color:var(--ink-soft);writing-mode:vertical-rl;
+}
+.scroll-cue::after{content:"";width:1px;height:72px;background:var(--ink-soft);transform-origin:top;animation:cue 2.2s ease-in-out infinite}
+@keyframes cue{0%{transform:scaleY(0)}45%{transform:scaleY(1)}100%{transform:scaleY(1);opacity:0}}
+@media(max-width:640px){
+  .hero{align-items:flex-end}
+  .hero-media::after{background:linear-gradient(180deg,rgba(247,243,236,.55) 0%,rgba(247,243,236,.88) 55%,rgba(247,243,236,.97) 100%)}
+  .hero-in{padding-bottom:88px}
+  .scroll-cue{display:none}
+}
+
+/* ---------- marquee ---------- */
+.marquee{background:var(--moss-deep);color:var(--paper);overflow:hidden;padding:14px 0}
+.marquee-track{display:flex;gap:0;width:max-content;animation:marq 36s linear infinite}
+.marquee-track span{display:inline-flex;align-items:center;gap:28px;padding-right:28px;font-family:"Shippori Mincho B1",serif;font-size:15px;letter-spacing:.22em;white-space:nowrap}
+.marquee-track i{width:5px;height:5px;border-radius:50%;background:var(--accent);flex:none}
+@keyframes marq{to{transform:translateX(-50%)}}
+
+/* ---------- symptoms ---------- */
+.sym-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:16px}
+.sym-card{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--r);
+  padding:24px 22px;display:flex;gap:14px;align-items:flex-start;
+  transition:transform .3s ease,box-shadow .3s ease,border-color .3s ease;
+}
+.sym-card:hover{transform:translateY(-4px);box-shadow:var(--shadow);border-color:var(--moss)}
+.sym-card .check{
+  flex:none;width:26px;height:26px;border-radius:50%;background:var(--moss);
+  display:grid;place-items:center;margin-top:3px;
+}
+.sym-card .check svg{width:13px;height:13px;stroke:var(--paper);fill:none;stroke-width:2.6;stroke-linecap:round;stroke-linejoin:round}
+.sym-card p{font-weight:500;line-height:1.7}
+.sym-note{margin-top:32px;text-align:center;color:var(--ink-soft)}
+.sym-note strong{color:var(--ink)}
+@media(max-width:900px){.sym-grid{grid-template-columns:repeat(2,1fr)}}
+@media(max-width:560px){.sym-grid{grid-template-columns:1fr}.sym-card{padding:18px}}
+
+/* ---------- approach ---------- */
+.approach{background:var(--paper-2)}
+.approach-grid{display:grid;grid-template-columns:62fr 38fr;gap:56px;align-items:start}
+.approach-photo{position:sticky;top:calc(var(--head-h) + 24px);border-radius:var(--r);overflow:hidden;box-shadow:var(--shadow)}
+.approach-photo img{width:100%;height:520px;object-fit:cover;transform:scale(1.06);will-change:transform}
+.approach-photo figcaption{position:absolute;left:12px;bottom:12px;font-size:11px;color:#fff;background:rgba(46,42,37,.55);padding:3px 10px;border-radius:999px;letter-spacing:.08em}
+.approach-photo{position:sticky}
+.approach-steps{margin-top:40px;display:grid;gap:0}
+.a-step{display:flex;gap:20px;padding:24px 0;border-top:1px solid var(--line)}
+.a-step:last-child{border-bottom:1px solid var(--line)}
+.a-step .num{
+  font-family:"Shippori Mincho B1",serif;font-size:31px;font-weight:600;color:var(--accent);
+  line-height:1.2;flex:none;width:52px;
+}
+.a-step h3{font-size:20px;font-weight:700;margin-bottom:6px;letter-spacing:.04em}
+.a-step p{color:var(--ink-soft)}
+@media(max-width:900px){
+  .approach-grid{grid-template-columns:1fr;gap:32px}
+  .approach-photo{position:relative;top:0;order:-1}
+  .approach-photo img{height:300px}
+}
+
+/* ---------- reasons ---------- */
+.reason-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:16px}
+.reason-card{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--r);padding:32px 26px;
+  transition:transform .3s ease,box-shadow .3s ease;
+}
+.reason-card:hover{transform:translateY(-4px);box-shadow:var(--shadow)}
+.reason-card .r-num{font-family:"Shippori Mincho B1",serif;font-size:13px;letter-spacing:.3em;color:var(--accent);font-weight:700}
+.reason-card .r-icon{margin:18px 0 14px}
+.reason-card .r-icon svg{width:38px;height:38px;stroke:var(--moss);fill:none;stroke-width:1.5;stroke-linecap:round;stroke-linejoin:round}
+.reason-card h3{font-size:19px;line-height:1.6;margin-bottom:10px}
+.reason-card p{color:var(--ink-soft);font-size:15px}
+@media(max-width:900px){.reason-grid{grid-template-columns:1fr}}
+
+/* ---------- flow ---------- */
+.flow{background:var(--moss-deep);color:var(--paper)}
+.flow .sec-label{color:#D9A37E}
+.flow .sec-label::before{background:#D9A37E}
+.flow .sec-head p{color:#CFC8BA}
+.flow-grid{display:grid;grid-template-columns:38fr 62fr;gap:56px;align-items:start}
+.flow-photo{border-radius:var(--r);overflow:hidden;position:sticky;top:calc(var(--head-h) + 24px);box-shadow:0 20px 48px rgba(0,0,0,.3)}
+.flow-photo img{width:100%;height:480px;object-fit:cover}
+.flow-photo figcaption{font-size:11px;color:#CFC8BA;padding:10px 4px 0;background:var(--moss-deep)}
+.flow-list{position:relative;padding-left:8px}
+.flow-line{position:absolute;left:27px;top:12px;bottom:12px;width:2px;background:rgba(247,243,236,.16);border-radius:2px;overflow:hidden}
+.flow-line i{display:block;width:100%;height:100%;background:var(--accent);transform:scaleY(0);transform-origin:top}
+.f-step{position:relative;display:flex;gap:24px;padding:22px 0}
+.f-step .f-num{
+  flex:none;width:40px;height:40px;border-radius:50%;z-index:1;
+  border:1px solid rgba(247,243,236,.5);background:var(--moss-deep);
+  display:grid;place-items:center;font-family:"Shippori Mincho B1",serif;font-size:17px;
+  transition:background .4s ease,border-color .4s ease;
+}
+.f-step.on .f-num{background:var(--accent);border-color:var(--accent);color:#fff}
+.f-step h3{font-size:19px;margin-bottom:4px;letter-spacing:.04em}
+.f-step p{color:#CFC8BA;font-size:15px;max-width:480px}
+.f-step .f-time{font-size:12px;letter-spacing:.14em;color:#D9A37E;font-weight:700}
+@media(max-width:900px){
+  .flow-grid{grid-template-columns:1fr;gap:32px}
+  .flow-photo{position:relative;top:0}
+  .flow-photo img{height:260px}
+}
+
+/* ---------- price ---------- */
+.price-first{
+  background:var(--moss-deep);color:var(--paper);border-radius:var(--r);
+  padding:36px;display:flex;justify-content:space-between;align-items:center;gap:24px;flex-wrap:wrap;
+  box-shadow:var(--shadow);margin-bottom:16px;
+}
+.price-first .pf-tag{display:inline-block;font-size:12px;font-weight:700;letter-spacing:.2em;color:#2B4034;background:#E9C9A8;border-radius:999px;padding:4px 14px;margin-bottom:12px}
+.price-first h3{font-family:"Shippori Mincho B1",serif;font-size:25px;font-weight:600;letter-spacing:.05em}
+.price-first p{color:#CFC8BA;font-size:14px;margin-top:6px}
+.price-first .pf-price{font-family:"Shippori Mincho B1",serif;font-size:39px;font-weight:700;white-space:nowrap}
+.price-first .pf-price small{font-size:14px;font-weight:500}
+.price-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:16px}
+.price-card{background:var(--card);border:1px solid var(--line);border-radius:var(--r);padding:28px 24px;transition:transform .3s ease,box-shadow .3s ease}
+.price-card:hover{transform:translateY(-4px);box-shadow:var(--shadow)}
+.price-card h3{font-size:17px;margin-bottom:6px}
+.price-card .p-time{font-size:13px;color:var(--ink-soft);letter-spacing:.1em}
+.price-card .p-price{font-family:"Shippori Mincho B1",serif;font-size:31px;font-weight:700;margin-top:12px}
+.price-card .p-price small{font-size:13px;font-weight:500;color:var(--ink-soft)}
+.price-card p{font-size:14px;color:var(--ink-soft);margin-top:10px}
+.price-note{margin-top:20px;font-size:13px;color:var(--ink-soft)}
+@media(max-width:900px){.price-grid{grid-template-columns:1fr}.price-first{padding:28px 24px}}
+
+/* ---------- voices ---------- */
+.voices{background:var(--paper-2)}
+.voice-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:16px}
+.voice-card{background:var(--card);border:1px solid var(--line);border-radius:var(--r);padding:28px 24px;display:flex;flex-direction:column;gap:14px;transition:transform .3s ease,box-shadow .3s ease}
+.voice-card:hover{transform:translateY(-4px);box-shadow:var(--shadow)}
+.stars{display:flex;gap:3px}
+.stars svg{width:16px;height:16px;fill:var(--accent)}
+.voice-card blockquote{font-size:15.5px;line-height:1.85}
+.voice-card .v-who{margin-top:auto;font-size:13px;color:var(--ink-soft);letter-spacing:.06em}
+.voice-note{margin-top:20px;font-size:12px;color:var(--ink-soft)}
+@media(max-width:900px){.voice-grid{grid-template-columns:1fr}}
+
+/* ---------- selfcare strip ---------- */
+.selfcare-grid{display:grid;grid-template-columns:38fr 62fr;gap:56px;align-items:center}
+.selfcare-photo{border-radius:var(--r);overflow:hidden;box-shadow:var(--shadow)}
+.selfcare-photo img{width:100%;height:340px;object-fit:cover;transform:scale(1.05);will-change:transform}
+.selfcare-photo{position:relative}
+.selfcare-photo figcaption{position:absolute;left:12px;bottom:12px;font-size:11px;color:#fff;background:rgba(46,42,37,.55);padding:3px 10px;border-radius:999px;letter-spacing:.08em}
+@media(max-width:900px){.selfcare-grid{grid-template-columns:1fr;gap:32px}}
+
+/* ---------- faq ---------- */
+.faq-list{max-width:760px}
+.faq-item{border-top:1px solid var(--line)}
+.faq-item:last-child{border-bottom:1px solid var(--line)}
+.faq-q{
+  width:100%;display:flex;justify-content:space-between;align-items:center;gap:16px;
+  background:none;border:none;cursor:pointer;text-align:left;
+  font-family:inherit;font-size:16.5px;font-weight:700;color:var(--ink);
+  padding:22px 4px;letter-spacing:.03em;
+}
+.faq-q .q-mark{font-family:"Shippori Mincho B1",serif;color:var(--accent);margin-right:12px}
+.faq-q .f-icon{flex:none;width:30px;height:30px;border:1px solid var(--line);border-radius:50%;display:grid;place-items:center;transition:transform .35s ease,background .35s ease}
+.faq-q .f-icon svg{width:13px;height:13px;stroke:var(--moss);fill:none;stroke-width:2;stroke-linecap:round}
+.faq-item.open .f-icon{transform:rotate(45deg);background:var(--paper-2)}
+.faq-a{max-height:0;overflow:hidden;transition:max-height .45s ease}
+.faq-a p{padding:0 4px 24px 40px;color:var(--ink-soft);max-width:640px}
+@media(max-width:560px){.faq-a p{padding-left:4px}}
+
+/* ---------- access ---------- */
+.access{background:var(--paper-2)}
+.access-grid{display:grid;grid-template-columns:1fr 1fr;gap:56px;align-items:start}
+.access-photo{border-radius:var(--r);overflow:hidden;box-shadow:var(--shadow);position:relative}
+.access-photo img{width:100%;height:100%;min-height:320px;object-fit:cover}
+.access-photo figcaption{position:absolute;left:12px;bottom:12px;font-size:11px;color:#fff;background:rgba(46,42,37,.55);padding:3px 10px;border-radius:999px;letter-spacing:.08em}
+.info-table{width:100%;border-collapse:collapse;background:var(--card);border:1px solid var(--line);border-radius:var(--r);overflow:hidden}
+.info-table th,.info-table td{padding:16px 20px;text-align:left;font-size:15px;vertical-align:top}
+.info-table th{width:104px;font-weight:700;color:var(--moss-deep);background:var(--paper);border-bottom:1px solid var(--line);white-space:nowrap}
+.info-table td{border-bottom:1px solid var(--line)}
+.info-table tr:last-child th,.info-table tr:last-child td{border-bottom:none}
+.hours{width:100%;border-collapse:collapse;margin-top:8px;font-size:14px}
+.hours th,.hours td{border:1px solid var(--line);padding:8px 4px;text-align:center;background:var(--card)}
+.hours th{background:var(--paper);font-weight:700}
+.hours .closed{color:var(--accent);font-weight:700}
+@media(max-width:900px){.access-grid{grid-template-columns:1fr;gap:32px}}
+
+/* ---------- final cta ---------- */
+.final-cta{background:var(--moss-deep);color:var(--paper);text-align:center;padding:112px 0}
+.final-cta h2{font-family:"Shippori Mincho B1",serif;font-weight:600;font-size:clamp(25px,4.6vw,39px);line-height:1.6;letter-spacing:.06em}
+.final-cta p{color:#CFC8BA;margin-top:18px}
+.final-cta .cta-row{display:flex;justify-content:center;flex-wrap:wrap;gap:14px;margin-top:36px}
+.btn-paper{background:var(--paper);color:var(--moss-deep);border-radius:999px;padding:15px 36px;font-size:16px}
+.btn-paper:hover{background:#fff;transform:translateY(-2px);box-shadow:0 12px 26px rgba(0,0,0,.25)}
+.btn-line{background:transparent;color:var(--paper);border:1px solid rgba(247,243,236,.6);border-radius:999px;padding:15px 36px;font-size:16px}
+.btn-line:hover{border-color:var(--paper);transform:translateY(-2px)}
+
+/* ---------- footer ---------- */
+footer{background:#22271F;color:#B9B2A4;padding:56px 0 120px;font-size:13.5px}
+.footer-in{display:flex;justify-content:space-between;gap:32px;flex-wrap:wrap}
+footer .f-logo{font-family:"Shippori Mincho B1",serif;font-size:20px;color:var(--paper);letter-spacing:.14em;margin-bottom:10px}
+footer nav{display:flex;gap:20px;flex-wrap:wrap}
+footer nav a:hover{color:var(--paper)}
+.disclaimer{margin-top:36px;padding-top:20px;border-top:1px solid rgba(247,243,236,.14);font-size:12px;color:#8E887B;line-height:1.9}
+
+/* ---------- mobile fixed bar ---------- */
+.mobile-bar{
+  position:fixed;left:0;right:0;bottom:0;z-index:60;display:none;gap:10px;
+  padding:10px 12px calc(10px + env(safe-area-inset-bottom));
+  background:rgba(247,243,236,.94);backdrop-filter:blur(10px);border-top:1px solid var(--line);
+}
+.mobile-bar .btn{flex:1;padding:13px 8px;font-size:15px;border-radius:12px}
+.mobile-bar .btn-tel{flex:0 0 40%;background:var(--card);color:var(--ink);border:1px solid var(--ink)}
+@media(max-width:900px){.mobile-bar{display:flex}}
+
+@media(max-width:640px){
+  section{padding:64px 0}
+  .sec-head{margin-bottom:32px}
+  .final-cta{padding:72px 0}
+}
+@media(prefers-reduced-motion:reduce){
+  *,*::before,*::after{animation:none!important;transition:none!important}
+  .io{opacity:1;transform:none}
+  html{scroll-behavior:auto}
+}
+</style>
+</head>
+<body>
+
+<header id="header">
+  <div class="header-in">
+    <a class="logo" href="#top">
+      <span class="logo-main">静庵整体院</span>
+      <span class="logo-sub">SEITAI SHIZUAN</span>
+    </a>
+    <nav class="main-nav">
+      <a href="#symptoms">お悩み</a>
+      <a href="#approach">施術の考え方</a>
+      <a href="#flow">施術の流れ</a>
+      <a href="#price">料金</a>
+      <a href="#faq">よくある質問</a>
+      <a href="#access">アクセス</a>
+    </nav>
+    <a class="btn btn-primary btn-head" href="#reserve">予約する</a>
+  </div>
+</header>
+
+<main id="top">
+
+  <!-- HERO -->
+  <div class="hero">
+    <div class="hero-media"><img id="heroImg" src="img/hero.jpg" alt="整体院で施術を受ける様子（イメージ写真）"></div>
+    <div class="hero-in">
+      <p class="hero-label">札幌・大通の整体院</p>
+      <h1><span class="ph">繰り返す不調には、</span><br><span class="ph"><span class="accent">理由</span>があります。</span></h1>
+      <p class="hero-sub">痛む場所をほぐしても、また戻ってしまう。静庵整体院は、姿勢と体の使い方から原因を探し、一人ひとりに合わせた施術で、根本からの改善を目指します。</p>
+      <div class="hero-cta">
+        <a class="btn btn-primary btn-hero" href="#reserve">予約する</a>
+        <a class="btn btn-ghost btn-hero" href="#price">料金を見る</a>
+      </div>
+      <div class="hero-chips">
+        <span><svg viewBox="0 0 24 24"><path d="M20 6L9 17l-5-5"/></svg>完全予約制</span>
+        <span><svg viewBox="0 0 24 24"><path d="M20 6L9 17l-5-5"/></svg>初回は検査・説明つき</span>
+        <span><svg viewBox="0 0 24 24"><path d="M20 6L9 17l-5-5"/></svg>大通駅から徒歩4分</span>
+      </div>
+    </div>
+    <div class="scroll-cue">SCROLL</div>
+  </div>
+
+  <!-- MARQUEE -->
+  <div class="marquee" aria-hidden="true">
+    <div class="marquee-track" id="marqueeTrack">
+      <span>肩こり<i></i>腰痛<i></i>頭痛<i></i>首のこり<i></i>姿勢のゆがみ<i></i>産後の骨盤ケア<i></i>自律神経の乱れ<i></i>慢性的な疲れ<i></i></span>
+    </div>
+  </div>
+
+  <!-- SYMPTOMS -->
+  <section id="symptoms">
+    <div class="wrap">
+      <div class="sec-head io">
+        <p class="sec-label">SYMPTOMS</p>
+        <h2><span class="ph">こんなお悩みは</span><span class="ph">ありませんか</span></h2>
+        <p>「いつものこと」と我慢してきた不調も、原因をたどると体の使い方のクセに行き着くことが少なくありません。</p>
+      </div>
+      <div class="sym-grid">
+        <div class="sym-card io"><span class="check"><svg viewBox="0 0 24 24"><path d="M20 6L9 17l-5-5"/></svg></span><p>デスクワークで肩こり・頭痛がつらい</p></div>
+        <div class="sym-card io" style="--d:.07s"><span class="check"><svg viewBox="0 0 24 24"><path d="M20 6L9 17l-5-5"/></svg></span><p>朝起きると腰が重い、痛い</p></div>
+        <div class="sym-card io" style="--d:.14s"><span class="check"><svg viewBox="0 0 24 24"><path d="M20 6L9 17l-5-5"/></svg></span><p>猫背など、姿勢の悪さが気になる</p></div>
+        <div class="sym-card io"><span class="check"><svg viewBox="0 0 24 24"><path d="M20 6L9 17l-5-5"/></svg></span><p>産後の骨盤のゆがみが気になる</p></div>
+        <div class="sym-card io" style="--d:.07s"><span class="check"><svg viewBox="0 0 24 24"><path d="M20 6L9 17l-5-5"/></svg></span><p>マッサージに行っても、すぐ元に戻る</p></div>
+        <div class="sym-card io" style="--d:.14s"><span class="check"><svg viewBox="0 0 24 24"><path d="M20 6L9 17l-5-5"/></svg></span><p>雪かきや立ち仕事で体が悲鳴をあげている</p></div>
+      </div>
+      <p class="sym-note io">一つでも当てはまったら、まずは<strong>原因を確かめる</strong>ところから始めてみませんか。</p>
+    </div>
+  </section>
+
+  <!-- APPROACH -->
+  <section class="approach" id="approach">
+    <div class="wrap">
+      <div class="approach-grid">
+        <div>
+          <div class="sec-head io" style="margin-bottom:8px">
+            <p class="sec-label">APPROACH</p>
+            <h2><span class="ph">痛む場所だけを、</span><span class="ph">ほぐさない。</span></h2>
+            <p>不調の原因は、痛む場所そのものではなく、姿勢の崩れや体の使い方のクセにあることが少なくありません。静庵整体院では、初回に姿勢と動きを丁寧に検査し、原因と改善の道筋を言葉で説明してから、施術に入ります。</p>
+          </div>
+          <div class="approach-steps">
+            <div class="a-step io">
+              <span class="num">01</span>
+              <div><h3>検査する</h3><p>姿勢・関節の可動域・体の使い方を確認し、不調の原因を探します。</p></div>
+            </div>
+            <div class="a-step io" style="--d:.08s">
+              <span class="num">02</span>
+              <div><h3>整える</h3><p>原因に合わせて、筋肉と関節に無理のない手技でアプローチします。</p></div>
+            </div>
+            <div class="a-step io" style="--d:.16s">
+              <span class="num">03</span>
+              <div><h3>保つ</h3><p>自宅でできるセルフケアをお伝えし、通院からの「卒業」を目指します。</p></div>
+            </div>
+          </div>
+        </div>
+        <figure class="approach-photo io">
+          <img id="approachImg" src="img/posture.jpg" alt="姿勢の状態を確認する様子（イメージ写真）">
+          <figcaption>イメージ写真</figcaption>
+        </figure>
+      </div>
+    </div>
+  </section>
+
+  <!-- REASONS -->
+  <section id="reasons">
+    <div class="wrap">
+      <div class="sec-head io">
+        <p class="sec-label">PROMISE</p>
+        <h2><span class="ph">安心して通える、</span><span class="ph">3つの約束</span></h2>
+      </div>
+      <div class="reason-grid">
+        <article class="reason-card io">
+          <p class="r-num">PROMISE 01</p>
+          <div class="r-icon"><svg viewBox="0 0 24 24"><circle cx="11" cy="11" r="7"/><path d="M21 21l-4.3-4.3M8 11h6M11 8v6"/></svg></div>
+          <h3>初回は、検査と説明に時間をかけます</h3>
+          <p>いきなり施術に入ることはしません。今の体の状態と、改善までの道筋を、先に言葉でお伝えします。</p>
+        </article>
+        <article class="reason-card io" style="--d:.08s">
+          <p class="r-num">PROMISE 02</p>
+          <div class="r-icon"><svg viewBox="0 0 24 24"><path d="M12 21s-7.5-4.6-9.5-9C1 8.5 3 5 6.5 5c2 0 3.5 1 4.5 2.5C12 6 13.5 5 15.5 5 19 5 21 8.5 20.5 12c-1 4.4-8.5 9-8.5 9z" transform="scale(.92) translate(1,1)"/></svg></div>
+          <h3>無理な勧誘はしません</h3>
+          <p>回数券やコースの押し売りはいたしません。必要な通院の目安はお伝えしますが、決めるのはご本人です。</p>
+        </article>
+        <article class="reason-card io" style="--d:.16s">
+          <p class="r-num">PROMISE 03</p>
+          <div class="r-icon"><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3.5 2"/></svg></div>
+          <h3>完全予約制で、お待たせしません</h3>
+          <p>お一人ずつ枠をお取りする完全予約制です。待ち時間なく、落ち着いた空間で施術を受けられます。</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- FLOW -->
+  <section class="flow" id="flow">
+    <div class="wrap">
+      <div class="sec-head io">
+        <p class="sec-label">FLOW</p>
+        <h2><span class="ph">初めての方へ、</span><span class="ph">施術の流れ</span></h2>
+        <p>初回は検査とカウンセリングを含めて約80分です。2回目以降は施術を中心に進めます。</p>
+      </div>
+      <div class="flow-grid">
+        <figure class="flow-photo io">
+          <img src="img/room.jpg" alt="施術室の様子（イメージ写真）">
+          <figcaption>施術室（イメージ写真）</figcaption>
+        </figure>
+        <div class="flow-list" id="flowList">
+          <div class="flow-line"><i id="flowProgress"></i></div>
+          <div class="f-step io">
+            <span class="f-num">1</span>
+            <div><p class="f-time">STEP 01</p><h3>ご予約</h3><p>Webまたはお電話でご予約ください。当日の空き状況はお電話が確実です。</p></div>
+          </div>
+          <div class="f-step io">
+            <span class="f-num">2</span>
+            <div><p class="f-time">STEP 02 ・ 初回 約30分</p><h3>カウンセリング・検査</h3><p>お悩みをお聞きし、姿勢と体の動きを検査します。原因と改善の道筋をご説明します。</p></div>
+          </div>
+          <div class="f-step io">
+            <span class="f-num">3</span>
+            <div><p class="f-time">STEP 03 ・ 約50分</p><h3>施術</h3><p>検査結果に合わせ、筋肉と関節へ無理のない手技でアプローチします。</p></div>
+          </div>
+          <div class="f-step io">
+            <span class="f-num">4</span>
+            <div><p class="f-time">STEP 04</p><h3>状態の確認と計画</h3><p>施術前後の変化を確認し、今後の通院の目安をお伝えします。</p></div>
+          </div>
+          <div class="f-step io">
+            <span class="f-num">5</span>
+            <div><p class="f-time">STEP 05</p><h3>セルフケアのご提案</h3><p>ご自宅でできる簡単なケアをお伝えします。次回のご予約は任意です。</p></div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- PRICE -->
+  <section id="price">
+    <div class="wrap">
+      <div class="sec-head io">
+        <p class="sec-label">PRICE</p>
+        <h2><span class="ph">料金のご案内</span></h2>
+        <p>表示はすべて税込です。施術前に料金をご説明し、同意のない追加料金はいただきません。</p>
+      </div>
+      <div class="price-first io">
+        <div>
+          <span class="pf-tag">初回限定</span>
+          <h3>検査・カウンセリング ＋ 施術</h3>
+          <p>初回 約80分（検査・説明 約30分 ＋ 施術 約50分）</p>
+        </div>
+        <p class="pf-price">¥4,980<small>（税込）</small></p>
+      </div>
+      <div class="price-grid">
+        <article class="price-card io">
+          <h3>全身整体</h3><p class="p-time">約60分</p>
+          <p class="p-price">¥6,600<small>（税込）</small></p>
+          <p>肩こり・腰痛など、繰り返す不調に。姿勢と体の使い方から整えます。</p>
+        </article>
+        <article class="price-card io" style="--d:.08s">
+          <h3>全身整体じっくり</h3><p class="p-time">約90分</p>
+          <p class="p-price">¥8,800<small>（税込）</small></p>
+          <p>複数のお悩みをまとめてケアしたい方に。セルフケア指導つき。</p>
+        </article>
+        <article class="price-card io" style="--d:.16s">
+          <h3>産後骨盤ケア</h3><p class="p-time">約60分</p>
+          <p class="p-price">¥6,600<small>（税込）</small></p>
+          <p>産後の骨盤のゆがみや腰の痛みに。お子さま連れはご予約時にご相談ください。</p>
+        </article>
+      </div>
+      <p class="price-note io">※ 回数券もご用意していますが、ご案内は院内でのみ行います。無理な勧誘はいたしません。</p>
+    </div>
+  </section>
+
+  <!-- VOICES -->
+  <section class="voices" id="voices">
+    <div class="wrap">
+      <div class="sec-head io">
+        <p class="sec-label">VOICE</p>
+        <h2><span class="ph">ご利用者さまの声</span></h2>
+      </div>
+      <div class="voice-grid">
+        <article class="voice-card io">
+          <div class="stars"><svg viewBox="0 0 24 24"><path d="M12 2l2.9 6.3 6.9.8-5.1 4.7 1.4 6.8L12 17.2 5.9 20.6l1.4-6.8L2.2 9.1l6.9-.8z"/></svg><svg viewBox="0 0 24 24"><path d="M12 2l2.9 6.3 6.9.8-5.1 4.7 1.4 6.8L12 17.2 5.9 20.6l1.4-6.8L2.2 9.1l6.9-.8z"/></svg><svg viewBox="0 0 24 24"><path d="M12 2l2.9 6.3 6.9.8-5.1 4.7 1.4 6.8L12 17.2 5.9 20.6l1.4-6.8L2.2 9.1l6.9-.8z"/></svg><svg viewBox="0 0 24 24"><path d="M12 2l2.9 6.3 6.9.8-5.1 4.7 1.4 6.8L12 17.2 5.9 20.6l1.4-6.8L2.2 9.1l6.9-.8z"/></svg><svg viewBox="0 0 24 24"><path d="M12 2l2.9 6.3 6.9.8-5.1 4.7 1.4 6.8L12 17.2 5.9 20.6l1.4-6.8L2.2 9.1l6.9-.8z"/></svg></div>
+          <blockquote>マッサージではすぐ戻っていた肩こりが、姿勢から見てもらうようになって、仕事終わりの重さが変わりました。</blockquote>
+          <p class="v-who">40代・女性（デスクワーク）</p>
+        </article>
+        <article class="voice-card io" style="--d:.08s">
+          <div class="stars"><svg viewBox="0 0 24 24"><path d="M12 2l2.9 6.3 6.9.8-5.1 4.7 1.4 6.8L12 17.2 5.9 20.6l1.4-6.8L2.2 9.1l6.9-.8z"/></svg><svg viewBox="0 0 24 24"><path d="M12 2l2.9 6.3 6.9.8-5.1 4.7 1.4 6.8L12 17.2 5.9 20.6l1.4-6.8L2.2 9.1l6.9-.8z"/></svg><svg viewBox="0 0 24 24"><path d="M12 2l2.9 6.3 6.9.8-5.1 4.7 1.4 6.8L12 17.2 5.9 20.6l1.4-6.8L2.2 9.1l6.9-.8z"/></svg><svg viewBox="0 0 24 24"><path d="M12 2l2.9 6.3 6.9.8-5.1 4.7 1.4 6.8L12 17.2 5.9 20.6l1.4-6.8L2.2 9.1l6.9-.8z"/></svg><svg viewBox="0 0 24 24"><path d="M12 2l2.9 6.3 6.9.8-5.1 4.7 1.4 6.8L12 17.2 5.9 20.6l1.4-6.8L2.2 9.1l6.9-.8z"/></svg></div>
+          <blockquote>説明が丁寧で、なぜ腰が痛むのか初めて分かりました。通う目安も最初に教えてもらえたので安心でした。</blockquote>
+          <p class="v-who">50代・男性（立ち仕事）</p>
+        </article>
+        <article class="voice-card io" style="--d:.16s">
+          <div class="stars"><svg viewBox="0 0 24 24"><path d="M12 2l2.9 6.3 6.9.8-5.1 4.7 1.4 6.8L12 17.2 5.9 20.6l1.4-6.8L2.2 9.1l6.9-.8z"/></svg><svg viewBox="0 0 24 24"><path d="M12 2l2.9 6.3 6.9.8-5.1 4.7 1.4 6.8L12 17.2 5.9 20.6l1.4-6.8L2.2 9.1l6.9-.8z"/></svg><svg viewBox="0 0 24 24"><path d="M12 2l2.9 6.3 6.9.8-5.1 4.7 1.4 6.8L12 17.2 5.9 20.6l1.4-6.8L2.2 9.1l6.9-.8z"/></svg><svg viewBox="0 0 24 24"><path d="M12 2l2.9 6.3 6.9.8-5.1 4.7 1.4 6.8L12 17.2 5.9 20.6l1.4-6.8L2.2 9.1l6.9-.8z"/></svg><svg viewBox="0 0 24 24"><path d="M12 2l2.9 6.3 6.9.8-5.1 4.7 1.4 6.8L12 17.2 5.9 20.6l1.4-6.8L2.2 9.1l6.9-.8z"/></svg></div>
+          <blockquote>産後の腰の痛みで通い始めました。今は子どもと公園で一緒に走れるようになって、うれしいです。</blockquote>
+          <p class="v-who">30代・女性（産後ケア）</p>
+        </article>
+      </div>
+      <p class="voice-note io">※ 個人の感想です。感じ方には個人差があります。</p>
+    </div>
+  </section>
+
+  <!-- SELFCARE -->
+  <section id="selfcare">
+    <div class="wrap">
+      <div class="selfcare-grid">
+        <figure class="selfcare-photo io">
+          <img id="selfcareImg" src="img/selfcare.jpg" alt="自宅でセルフケアをする様子（イメージ写真）">
+          <figcaption>イメージ写真</figcaption>
+        </figure>
+        <div class="io">
+          <div class="sec-head" style="margin-bottom:24px">
+            <p class="sec-label">SELF CARE</p>
+            <h2><span class="ph">整えた体を、</span><span class="ph">保つために。</span></h2>
+          </div>
+          <p style="color:var(--ink-soft)">施術の効果を長持ちさせる鍵は、日々の過ごし方です。静庵整体院では、お一人おひとりの生活に合わせて、無理なく続けられるセルフケアだけをお伝えします。難しい運動や道具は必要ありません。「通う」から「自分で保てる」へ。それが私たちの考えるゴールです。</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- FAQ -->
+  <section id="faq" style="padding-top:0">
+    <div class="wrap">
+      <div class="sec-head io">
+        <p class="sec-label">FAQ</p>
+        <h2><span class="ph">よくあるご質問</span></h2>
+      </div>
+      <div class="faq-list io">
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false"><span><span class="q-mark">Q</span>施術は痛いですか？</span><span class="f-icon"><svg viewBox="0 0 24 24"><path d="M12 5v14M5 12h14"/></svg></span></button>
+          <div class="faq-a"><p>基本的に、痛みの少ない施術です。強く押したり、無理に体をひねったりすることはありません。刺激の感じ方には個人差があるため、施術中もお声がけしながら進めます。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false"><span><span class="q-mark">Q</span>どのくらい通えばいいですか？</span><span class="f-icon"><svg viewBox="0 0 24 24"><path d="M12 5v14M5 12h14"/></svg></span></button>
+          <div class="faq-a"><p>症状や生活習慣によって異なります。初回の検査の際に、改善までの目安をお伝えします。通院を強制することはありませんので、ご自身のペースでご検討ください。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false"><span><span class="q-mark">Q</span>服装はどうすればいいですか？</span><span class="f-icon"><svg viewBox="0 0 24 24"><path d="M12 5v14M5 12h14"/></svg></span></button>
+          <div class="faq-a"><p>動きやすい服装でお越しください。スカートやデニムの方は、お着替え（無料）もご用意していますので、お仕事帰りでもそのままお立ち寄りいただけます。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false"><span><span class="q-mark">Q</span>当日予約はできますか？</span><span class="f-icon"><svg viewBox="0 0 24 24"><path d="M12 5v14M5 12h14"/></svg></span></button>
+          <div class="faq-a"><p>空きがあれば当日でもご予約いただけます。完全予約制のため、ご来院前にお電話またはWebで空き状況をご確認ください。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false"><span><span class="q-mark">Q</span>子ども連れでも大丈夫ですか？</span><span class="f-icon"><svg viewBox="0 0 24 24"><path d="M12 5v14M5 12h14"/></svg></span></button>
+          <div class="faq-a"><p>お子さま連れのご来院も可能です。施術スペースの都合上、ご予約の際に一言ご相談ください。ベビーカーのままお入りいただけます。</p></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ACCESS -->
+  <section class="access" id="access">
+    <div class="wrap">
+      <div class="sec-head io">
+        <p class="sec-label">ACCESS</p>
+        <h2><span class="ph">アクセス・営業時間</span></h2>
+      </div>
+      <div class="access-grid">
+        <figure class="access-photo io">
+          <img src="img/room.jpg" alt="院内の様子（イメージ写真）">
+          <figcaption>院内（イメージ写真）</figcaption>
+        </figure>
+        <div class="io">
+          <table class="info-table">
+            <tr><th>住所</th><td>〒060-0061<br>札幌市中央区南1条西7丁目（サンプル住所）</td></tr>
+            <tr><th>最寄り駅</th><td>地下鉄「大通駅」徒歩4分／市電「西8丁目駅」徒歩3分</td></tr>
+            <tr><th>電話</th><td>011-000-0000（サンプル番号）</td></tr>
+            <tr><th>駐車場</th><td>近隣コインパーキングをご利用ください</td></tr>
+          </table>
+          <table class="hours" aria-label="営業時間">
+            <tr><th></th><th>月</th><th>火</th><th>水</th><th>木</th><th>金</th><th>土</th><th>日祝</th></tr>
+            <tr><th>10:00–20:00</th><td>●</td><td>●</td><td>●</td><td>●</td><td>●</td><td>▲</td><td class="closed">休</td></tr>
+          </table>
+          <p style="font-size:13px;color:var(--ink-soft);margin-top:10px">▲ 土曜は10:00–18:00／最終受付は閉院の1時間前です。完全予約制。</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- FINAL CTA -->
+  <section class="final-cta" id="reserve">
+    <div class="wrap io">
+      <h2><span class="ph">まずは、</span><span class="ph">原因を確かめる</span><span class="ph">ところから。</span></h2>
+      <p>初回は検査と説明を丁寧に行います。無理な勧誘はありませんので、安心してお越しください。</p>
+      <div class="cta-row">
+        <a class="btn btn-paper" href="tel:0110000000">電話で予約する</a>
+        <a class="btn btn-line" href="#price">料金を確認する</a>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer>
+  <div class="wrap">
+    <div class="footer-in">
+      <div>
+        <p class="f-logo">静庵整体院</p>
+        <p>札幌市中央区南1条西7丁目（サンプル住所）<br>地下鉄「大通駅」徒歩4分</p>
+      </div>
+      <nav>
+        <a href="#symptoms">お悩み</a>
+        <a href="#approach">施術の考え方</a>
+        <a href="#flow">施術の流れ</a>
+        <a href="#price">料金</a>
+        <a href="#faq">よくある質問</a>
+        <a href="#access">アクセス</a>
+      </nav>
+    </div>
+    <p class="disclaimer">※ このページは、ホームページ制作サービス「holly page」の制作サンプルです。実在の店舗ではありません。掲載している写真はイメージ写真、料金・住所・電話番号・ご利用者さまの声はサンプルとして作成したものです。</p>
+  </div>
+</footer>
+
+<div class="mobile-bar">
+  <a class="btn btn-tel" href="tel:0110000000">電話する</a>
+  <a class="btn btn-primary" href="#reserve">予約する</a>
+</div>
+
+<script>
+(function(){
+  var reduce = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+
+  /* header state */
+  var header = document.getElementById('header');
+  function onScrollHeader(){ header.classList.toggle('scrolled', window.scrollY > 24); }
+  window.addEventListener('scroll', onScrollHeader, {passive:true});
+  onScrollHeader();
+
+  /* reveal on scroll */
+  var io = new IntersectionObserver(function(entries){
+    entries.forEach(function(e){
+      if(e.isIntersecting){ e.target.classList.add('on'); io.unobserve(e.target); }
+    });
+  }, {threshold:.12, rootMargin:'0px 0px -6% 0px'});
+  document.querySelectorAll('.io').forEach(function(el){ io.observe(el); });
+
+  /* flow: line progress + step activation */
+  var flowList = document.getElementById('flowList');
+  var flowBar = document.getElementById('flowProgress');
+  var steps = flowList ? flowList.querySelectorAll('.f-step') : [];
+  function onScrollFlow(){
+    if(!flowList) return;
+    var r = flowList.getBoundingClientRect();
+    var vh = window.innerHeight;
+    var total = r.height - vh * .35;
+    var done = Math.min(Math.max((vh * .65 - r.top) / total, 0), 1);
+    flowBar.style.transform = 'scaleY(' + done + ')';
+    steps.forEach(function(s){
+      var sr = s.getBoundingClientRect();
+      s.classList.toggle('on', sr.top < vh * .68);
+    });
+  }
+
+  /* parallax */
+  var heroImg = document.getElementById('heroImg');
+  var approachImg = document.getElementById('approachImg');
+  var selfcareImg = document.getElementById('selfcareImg');
+  var ticking = false;
+  function parallax(){
+    var y = window.scrollY;
+    if(heroImg && y < window.innerHeight * 1.2){
+      heroImg.style.transform = 'translateY(' + (y * .22) + 'px)';
+    }
+    [[approachImg],[selfcareImg]].forEach(function(pair){
+      var img = pair[0]; if(!img) return;
+      var r = img.parentElement.getBoundingClientRect();
+      if(r.bottom < 0 || r.top > window.innerHeight) return;
+      var p = (r.top + r.height/2 - window.innerHeight/2) / window.innerHeight;
+      img.style.transform = 'scale(1.08) translateY(' + (p * -18) + 'px)';
+    });
+  }
+  function onScroll(){
+    onScrollFlow();
+    if(!reduce && !ticking){
+      ticking = true;
+      requestAnimationFrame(function(){ parallax(); ticking = false; });
+    }
+  }
+  window.addEventListener('scroll', onScroll, {passive:true});
+  window.addEventListener('resize', onScroll);
+  onScroll();
+
+  /* marquee: duplicate content for seamless loop */
+  var track = document.getElementById('marqueeTrack');
+  if(track){ track.innerHTML += track.innerHTML; }
+
+  /* faq accordion */
+  document.querySelectorAll('.faq-item').forEach(function(item){
+    var btn = item.querySelector('.faq-q');
+    var panel = item.querySelector('.faq-a');
+    btn.addEventListener('click', function(){
+      var open = item.classList.contains('open');
+      document.querySelectorAll('.faq-item.open').forEach(function(o){
+        o.classList.remove('open');
+        o.querySelector('.faq-a').style.maxHeight = '0px';
+        o.querySelector('.faq-q').setAttribute('aria-expanded','false');
+      });
+      if(!open){
+        item.classList.add('open');
+        panel.style.maxHeight = panel.scrollHeight + 'px';
+        btn.setAttribute('aria-expanded','true');
+      }
+    });
+  });
+})();
+</script>
+</body>
+</html>
