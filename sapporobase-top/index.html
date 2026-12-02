@@ -1,0 +1,223 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>札幌BASE | AUTO SERVICE & CUSTOM</title>
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body class="is-loading">>
+
+  
+  <!-- ローディング画面 -->
+  <div id="loader">
+    <div class="loader-inner">
+      <img src="assets/logo.jpg" alt="札幌BASE" class="loader-logo">
+      <div class="loader-bar"><span></span></div>
+    </div>
+  </div>
+
+  
+
+  <!-- ヘッダー -->
+  <header class="header" id="header">
+    <div class="header-container">
+      <a href="#top" class="site-logo-link">
+        <img src="assets/logo.jpg" alt="札幌BASE" class="site-logo-img">
+      </a>
+
+      <nav class="nav-menu" id="navMenu">
+        <li class="nav-item"><a href="#top"><span class="nav-en">HOME</span><span class="nav-jp">ホーム</span></a></li>
+        <li class="nav-item"><a href="#service"><span class="nav-en">SERVICE</span><span class="nav-jp">事業内容</span></a></li>
+        <li class="nav-item"><a href="#gallery"><span class="nav-en">GALLERY</span><span class="nav-jp">ギャラリー</span></a></li>
+        <li class="nav-item"><a href="#stock"><span class="nav-en">STOCK CAR</span><span class="nav-jp">在庫車・販売</span></a></li>
+        <li class="nav-item"><a href="#shop"><span class="nav-en">SHOP INFO</span><span class="nav-jp">店舗情報</span></a></li>
+        <li class="nav-item"><a href="#instagram"><span class="nav-en">INSTAGRAM</span><span class="nav-jp">インスタグラム</span></a></li>
+        <!-- 問い合わせフォームのみ別ページ -->
+        <li class="nav-item"><a href="https://sapporobase-joint.com/contact/"><span class="nav-en">CONTACT</span><span class="nav-jp">問い合わせフォーム</span></a></li>
+      </nav>
+
+      <div class="header-right">
+        <div class="header-tel-box">
+          <div class="tel-number"><i class="fa-solid fa-phone"></i> 011-600-1038</div>
+          <div class="tel-hours">営業時間 10:00-19:00 [月曜〜土曜]</div>
+        </div>
+        <button class="mobile-toggle" id="mobileToggle" aria-label="メニューを開く">
+          <i class="fa-solid fa-bars"></i>
+        </button>
+      </div>
+    </div>
+  </header>
+<div style="position:fixed;top:10px;left:50%;transform:translateX(-50%);z-index:9999;background:rgba(200,0,0,.85);color:#fff;font-size:12px;padding:4px 14px;border-radius:999px;letter-spacing:.1em;">確認用プレビュー（本番ではありません）</div>
+<!-- ヒーロー（スライドショー＋ズーム） -->
+  <section class="hero" id="top">
+    <!-- ▼ メイン画像はここを差し替え -->
+    <div class="hero-slide is-active" style="background-image:url('hero1.jpg')"></div>
+      <div class="hero-slide" style="background-image:url('card.png')"></div>
+    </div>
+    <div class="hero-overlay"></div>
+
+    <div class="hero-content">
+      <h1 class="hero-title">
+        <span class="line"><span>MAKE YOUR</span></span>
+        <span class="line"><span>CAR LIFE</span></span>
+        <span class="line"><span>BETTER.</span></span>
+      </h1>
+      <p class="hero-subtitle">
+        クルマをもっと楽しく、もっと自由に。<br>
+        札幌BASEがあなたの理想をカタチにします。
+      </p>
+    </div>
+
+    <div class="hero-dots">
+      <button class="is-active" aria-label="スライド1"></button>
+      <button aria-label="スライド2"></button>
+    </div>
+
+    <a href="#service" class="scroll-down"><span>SCROLL</span></a>
+  </section>
+
+  <!-- 流れるテキスト -->
+  <div class="marquee" aria-hidden="true">
+    <div class="marquee-track">
+      <span>SAPPORO BASE ✦ AUTO SERVICE &amp; CUSTOM ✦ MAKE YOUR CAR LIFE BETTER ✦ </span>
+      <span>SAPPORO BASE ✦ AUTO SERVICE &amp; CUSTOM ✦ MAKE YOUR CAR LIFE BETTER ✦ </span>
+    </div>
+  </div>
+
+  <!-- 事業内容 -->
+  <section class="section" id="service">
+    <div class="section-header reveal">
+      <h2 class="section-title-en">SERVICE</h2>
+      <span class="section-title-jp">事業内容</span>
+    </div>
+
+    <div class="service-grid">
+      <div class="service-card reveal"><div class="service-num">01</div><img src="https://images.unsplash.com/photo-1552519507-da3b142c6e3d?auto=format&fit=crop&w=600&q=80" alt="新車・中古車販売" class="service-img"><div class="service-overlay"><div class="service-name-jp">新車・中古車販売</div><div class="service-name-en">NEW & USED CAR SALES</div></div></div>
+      <div class="service-card reveal"><div class="service-num">02</div><img src="https://images.unsplash.com/photo-1578844251758-2f71da64c96f?auto=format&fit=crop&w=600&q=80" alt="タイヤ保管" class="service-img"><div class="service-overlay"><div class="service-name-jp">タイヤ保管</div><div class="service-name-en">TIRE STORAGE</div></div></div>
+      <div class="service-card reveal"><div class="service-num">03</div><img src="https://images.unsplash.com/photo-1486262715619-67b85e0b08d3?auto=format&fit=crop&w=600&q=80" alt="自動車用品販売・取付" class="service-img"><div class="service-overlay"><div class="service-name-jp">自動車用品販売・取付</div><div class="service-name-en">AUTO PARTS & INSTALLATION</div></div></div>
+      <div class="service-card reveal"><div class="service-num">04</div><img src="https://images.unsplash.com/photo-1617814076367-b759c7d7e738?auto=format&fit=crop&w=600&q=80" alt="車検・整備・修理" class="service-img"><div class="service-overlay"><div class="service-name-jp">車検・整備・修理</div><div class="service-name-en">INSPECTION / MAINTENANCE / REPAIR</div></div></div>
+      <div class="service-card reveal"><div class="service-num">05</div><img src="https://images.unsplash.com/photo-1618843479313-40f8afb4b4d8?auto=format&fit=crop&w=600&q=80" alt="カスタムカー制作" class="service-img"><div class="service-overlay"><div class="service-name-jp">カスタムカー制作</div><div class="service-name-en">CUSTOM CAR PRODUCTION</div></div></div>
+      <div class="service-card reveal"><div class="service-num">06</div><img src="https://images.unsplash.com/photo-1545454675-3531b543be5d?auto=format&fit=crop&w=600&q=80" alt="カーオーディオ販売・取付" class="service-img"><div class="service-overlay"><div class="service-name-jp">カーオーディオ販売・取付</div><div class="service-name-en">CAR AUDIO & INSTALLATION</div></div></div>
+      <div class="service-card reveal"><div class="service-num">07</div><img src="https://images.unsplash.com/photo-1533473359331-0135ef1b58bf?auto=format&fit=crop&w=600&q=80" alt="4WD・SUV・ハイリフト制作" class="service-img"><div class="service-overlay"><div class="service-name-jp">4WD・SUV・ハイリフト制作</div><div class="service-name-en">4WD / SUV / HIGH LIFT CUSTOM</div></div></div>
+      <div class="service-card reveal"><div class="service-num">08</div><img src="https://images.unsplash.com/photo-1502877338535-766e1452684a?auto=format&fit=crop&w=600&q=80" alt="エアサス加工・取付" class="service-img"><div class="service-overlay"><div class="service-name-jp">エアサス加工・取付</div><div class="service-name-en">AIR SUSPENSION CUSTOM</div></div></div>
+      <div class="service-card reveal"><div class="service-num">09</div><img src="https://images.unsplash.com/photo-1563720223185-11003d516935?auto=format&fit=crop&w=600&q=80" alt="事故・故障車レッカー・修理" class="service-img"><div class="service-overlay"><div class="service-name-jp">事故・故障車レッカー・修理</div><div class="service-name-en">TOWING / REPAIR</div></div></div>
+      <div class="service-card reveal"><div class="service-num">10</div><img src="https://images.unsplash.com/photo-1549399542-7e3f8b79c341?auto=format&fit=crop&w=600&q=80" alt="レンタカー貸出" class="service-img"><div class="service-overlay"><div class="service-name-jp">レンタカー貸出</div><div class="service-name-en">RENT A CAR</div></div></div>
+      <div class="service-card reveal"><div class="service-num">11</div><img src="https://images.unsplash.com/photo-1565043589221-1a6fd9ae45c7?auto=format&fit=crop&w=600&q=80" alt="キッチンカー・キャンピングカー修理・製作" class="service-img"><div class="service-overlay"><div class="service-name-jp">キッチンカー・キャンピングカー修理・製作</div><div class="service-name-en">KITCHEN CAR / CAMPER REPAIR & BUILD</div></div></div>
+    </div>
+  </section>
+
+  <!-- ギャラリー -->
+  <section class="section" id="gallery">
+    <div class="section-header reveal">
+      <h2 class="section-title-en">GALLERY</h2>
+      <span class="section-title-jp">ギャラリー</span>
+    </div>
+    <div class="coming-soon reveal"><img src="coming.jpg" alt="準備中"></div>
+  </section>
+
+  <!-- 在庫車 -->
+  <section class="section" id="stock">
+    <div class="section-header reveal">
+      <h2 class="section-title-en">STOCK CAR</h2>
+      <span class="section-title-jp">在庫車・販売</span>
+    </div>
+    <div class="coming-soon reveal"><img src="coming.jpg" alt="準備中"></div>
+  </section>
+
+  <!-- 店舗情報 -->
+  <section class="section" id="shop">
+    <div class="section-header reveal">
+      <h2 class="section-title-en">SHOP INFO</h2>
+      <span class="section-title-jp">店舗情報</span>
+    </div>
+    <div class="shop-box reveal">
+      <div class="shop-text">
+        <h3>札幌BASE【札幌ベース】</h3>
+        <p><i class="fa-solid fa-location-dot"></i> 北海道札幌市東区栄町679-1</p>
+        <p><i class="fa-solid fa-clock"></i> 営業時間: 10:00 - 19:00 [月曜〜土曜]</p>
+        <p><i class="fa-solid fa-phone"></i> TEL: 011-600-1038</p>
+        <div class="sns-links">
+          <a href="https://www.instagram.com/sapporobase_by_joint/" target="_blank" class="sns-btn instagram" title="Instagram"><i class="fa-brands fa-instagram"></i></a>
+          <a href="https://line.me/R/ti/p/@644kyhzg" target="_blank" class="sns-btn line" title="公式LINE"><i class="fa-brands fa-line"></i></a>
+          <a href="tel:0116001038" class="sns-btn tel" title="電話する"><i class="fa-solid fa-phone"></i></a>
+        </div>
+      </div>
+      <div class="shop-map">
+        <!-- Googleマップ（住所を変える場合は q= の後ろを書き換え） -->
+        <iframe src="https://www.google.com/maps?q=%E5%8C%97%E6%B5%B7%E9%81%93%E6%9C%AD%E5%B9%8C%E5%B8%82%E6%9D%B1%E5%8C%BA%E6%A0%84%E7%94%BA679-1&z=16&output=embed" width="100%" height="100%" style="border:0;" allowfullscreen loading="lazy" referrerpolicy="no-referrer-when-downgrade" title="札幌BASE 地図"></iframe>
+      </div>
+    </div>
+  </section>
+
+  <!-- インスタグラム -->
+  <section class="section" id="instagram">
+    <div class="section-header reveal">
+      <h2 class="section-title-en">INSTAGRAM</h2>
+      <span class="section-title-jp">インスタグラム</span>
+    </div>
+
+    <div class="insta-grid" id="holly-ig-grid"></div>
+    <script>
+    (function () {
+      var grid = document.getElementById('holly-ig-grid');
+      if (!grid) return;
+      fetch('https://hollypage.jp/ig-feed/?key=d0070b042f275cde')
+        .then(function (r) { return r.json(); })
+        .then(function (data) {
+          if (!data || !data.ok || !data.items || !data.items.length) { grid.style.display = 'none'; return; }
+          data.items.slice(0, 8).forEach(function (item) {
+            var a = document.createElement('a');
+            a.href = item.permalink;
+            a.target = '_blank';
+            a.rel = 'noopener';
+            a.className = 'insta-item';
+            var img = document.createElement('img');
+            img.src = item.image;
+            img.alt = item.caption ? item.caption.slice(0, 60) : 'Instagram post';
+            img.loading = 'lazy';
+            var span = document.createElement('span');
+            span.innerHTML = '<i class="fa-brands fa-instagram"></i>';
+            a.appendChild(img);
+            a.appendChild(span);
+            grid.appendChild(a);
+          });
+        })
+        .catch(function () { grid.style.display = 'none'; });
+    })();
+    </script>
+
+    <div class="insta-follow reveal">
+      <a href="https://www.instagram.com/sapporobase_by_joint/" target="_blank" class="btn-outline"><i class="fa-brands fa-instagram"></i> FOLLOW US ON INSTAGRAM</a>
+    </div>
+  </section>
+
+
+  <!-- フッター -->
+  <footer class="footer">
+    <div class="footer-container">
+      <a href="#top"><img src="assets/logo.jpg" alt="札幌BASE" class="footer-logo-img"></a>
+      <div class="sns-links">
+        <a href="https://www.instagram.com/sapporobase_by_joint/" target="_blank" class="sns-btn instagram" title="Instagram"><i class="fa-brands fa-instagram"></i></a>
+        <a href="https://line.me/R/ti/p/@644kyhzg" target="_blank" class="sns-btn line" title="公式LINE"><i class="fa-brands fa-line"></i></a>
+        <a href="tel:0116001038" class="sns-btn tel" title="電話する"><i class="fa-solid fa-phone"></i></a>
+      </div>
+      <div class="footer-bottom">&copy; 札幌BASE AUTO SERVICE & CUSTOM by JOINT. All Rights Reserved.</div>
+    </div>
+  </footer>
+
+  <!-- ページトップへ -->
+  <a href="#top" class="page-top" id="pageTop" aria-label="ページトップへ"><i class="fa-solid fa-chevron-up"></i></a>
+
+  <!-- スマホ用下部固定バー -->
+  <div class="mobile-floating-bar">
+    <div class="mobile-bar-container">
+      <a href="tel:0116001038" class="mobile-bar-btn tel"><i class="fa-solid fa-phone"></i> TELでお問合せ</a>
+      <a href="https://line.me/R/ti/p/@644kyhzg" target="_blank" class="mobile-bar-btn line"><i class="fa-brands fa-line"></i> LINEで相談</a>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
