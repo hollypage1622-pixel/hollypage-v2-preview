@@ -13,7 +13,7 @@
   <!-- ローディング画面 -->
   <div id="loader">
     <div class="loader-inner">
-      <img src="assets/logo.jpg" alt="札幌BASE" class="loader-logo">
+      <img src="/assets/logo.jpg" alt="札幌BASE" class="loader-logo">
       <div class="loader-bar"><span></span></div>
     </div>
   </div>
@@ -24,7 +24,7 @@
   <header class="header" id="header">
     <div class="header-container">
       <a href="#top" class="site-logo-link">
-        <img src="assets/logo.jpg" alt="札幌BASE" class="site-logo-img">
+        <img src="/assets/logo.jpg" alt="札幌BASE" class="site-logo-img">
       </a>
 
       <nav class="nav-menu" id="navMenu">
@@ -49,12 +49,13 @@
       </div>
     </div>
   </header>
-<div style="position:fixed;top:10px;left:50%;transform:translateX(-50%);z-index:9999;background:rgba(200,0,0,.85);color:#fff;font-size:12px;padding:4px 14px;border-radius:999px;letter-spacing:.1em;">確認用プレビュー（本番ではありません）</div>
-<!-- ヒーロー（スライドショー＋ズーム） -->
+
+  <!-- ヒーロー（スライドショー＋ズーム） -->
   <section class="hero" id="top">
     <!-- ▼ メイン画像はここを差し替え -->
-    <div class="hero-slide is-active" style="background-image:url('hero1.jpg')"></div>
-      <div class="hero-slide" style="background-image:url('card.png')"></div>
+    <div class="hero-slides">
+      <div class="hero-slide is-active" style="background-image:url('/assets/hero1.jpg')"></div>
+      <div class="hero-slide" style="background-image:url('/assets/card.jpg')"></div>
     </div>
     <div class="hero-overlay"></div>
 
@@ -114,7 +115,7 @@
       <h2 class="section-title-en">GALLERY</h2>
       <span class="section-title-jp">ギャラリー</span>
     </div>
-    <div class="coming-soon reveal"><img src="coming.jpg" alt="準備中"></div>
+    <div class="coming-soon reveal"><img src="/assets/coming-v4.jpg" alt="準備中"></div>
   </section>
 
   <!-- 在庫車 -->
@@ -123,7 +124,7 @@
       <h2 class="section-title-en">STOCK CAR</h2>
       <span class="section-title-jp">在庫車・販売</span>
     </div>
-    <div class="coming-soon reveal"><img src="coming.jpg" alt="準備中"></div>
+    <div class="coming-soon reveal"><img src="/assets/coming-v4.jpg" alt="準備中"></div>
   </section>
 
   <!-- 店舗情報 -->
@@ -134,15 +135,18 @@
     </div>
     <div class="shop-box reveal">
       <div class="shop-text">
-        <h3>札幌BASE【札幌ベース】</h3>
+        <h3>株式会社JOINT</h3>
+        <p class="shop-name">札幌BASE</p>
         <p><i class="fa-solid fa-location-dot"></i> 北海道札幌市東区栄町679-1</p>
         <p><i class="fa-solid fa-clock"></i> 営業時間: 10:00 - 19:00 [月曜〜土曜]</p>
         <p><i class="fa-solid fa-phone"></i> TEL: 011-600-1038</p>
+        <p><i class="fa-solid fa-fax"></i> FAX: 011-600-0837</p>
         <div class="sns-links">
           <a href="https://www.instagram.com/sapporobase_by_joint/" target="_blank" class="sns-btn instagram" title="Instagram"><i class="fa-brands fa-instagram"></i></a>
           <a href="https://line.me/R/ti/p/@644kyhzg" target="_blank" class="sns-btn line" title="公式LINE"><i class="fa-brands fa-line"></i></a>
           <a href="tel:0116001038" class="sns-btn tel" title="電話する"><i class="fa-solid fa-phone"></i></a>
         </div>
+        <p class="company-link"><a href="company.html">会社概要 <i class="fa-solid fa-chevron-right"></i></a></p>
       </div>
       <div class="shop-map">
         <!-- Googleマップ（住所を変える場合は q= の後ろを書き換え） -->
@@ -197,7 +201,7 @@
   <!-- フッター -->
   <footer class="footer">
     <div class="footer-container">
-      <a href="#top"><img src="assets/logo.jpg" alt="札幌BASE" class="footer-logo-img"></a>
+      <a href="#top"><img src="/assets/logo.jpg" alt="札幌BASE" class="footer-logo-img"></a>
       <div class="sns-links">
         <a href="https://www.instagram.com/sapporobase_by_joint/" target="_blank" class="sns-btn instagram" title="Instagram"><i class="fa-brands fa-instagram"></i></a>
         <a href="https://line.me/R/ti/p/@644kyhzg" target="_blank" class="sns-btn line" title="公式LINE"><i class="fa-brands fa-line"></i></a>
@@ -218,6 +222,6 @@
     </div>
   </div>
 
-  <script src="script.js"></script>
+  <script src="assets/script.js"></script>
 </body>
 </html>
